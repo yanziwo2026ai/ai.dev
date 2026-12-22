@@ -1,0 +1,1 @@
+uv run mcp run server.py --transport streamable-http
